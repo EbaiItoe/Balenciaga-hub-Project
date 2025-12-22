@@ -1,8 +1,8 @@
-# Easyshop - Clothing Store E-Commerce Platform
+# Balanciaga Hub Project - Clothing Store E-Commerce Platform
 
 ## Overview
 
-Easyshop is a full-stack e-commerce application for a clothing store, built with **Spring Boot** backend and a modern web frontend. The platform enables customers to browse products, manage shopping carts, place orders, and allows businesses to monitor customer sentiment through reviews and feedback.
+Balanciaga-Hub is a full-stack e-commerce application for a clothing store, built with **Spring Boot** backend and a modern web frontend. The platform enables customers to browse products, manage shopping carts, place orders, and allows businesses to monitor customer sentiment through reviews and feedback.
 
 ## Project Structure
 
